@@ -14,6 +14,8 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
     - [ ] Existe [ ] Cambios OK 📄 `info.php`
     - [ ] Existe [ ] Cambios OK 📄 `module_meta.php`
     - [ ] Existe [ ] Cambios OK 📄 `settings.php`
+    - [ ] Tarea 1 (:hourglass: En Progreso)
+    - [x] Tarea 2 (:white_check_mark: Completado)
 
 ### 📁 `inc`
 - 📁 `languages`
