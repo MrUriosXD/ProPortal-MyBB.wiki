@@ -17,7 +17,7 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
 - 📁 `modules`
   - 📁 `portal`
     - [x] Existe  :red_circle: Cambios OK 📄 `blocks.php`
-    - [ ] Existe [ ] Cambios OK 📄 `info.php`
+    - [ ] Existe :green_circle: Cambios OK 📄 `info.php`
     - [ ] Existe [ ] Cambios OK 📄 `module_meta.php`
     - [ ] Existe [ ] Cambios OK 📄 `settings.php`
     - [ ] Tarea 1 (:hourglass: En Progreso)
