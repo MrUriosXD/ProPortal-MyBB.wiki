@@ -7,7 +7,7 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
 
 | Tarea              | En Progreso | Completado |
 |--------------------|-------------|------------|
-| Escribir código    | :red_circle:         | [ ]        |
+| Escribir código    | [ ]         | [ ]        |
 | Probar funcionalidad | [ ]       | [ ]        |
 | Subir a producción | [x]         | [x]        |
 
@@ -16,12 +16,12 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
 ### 📁 `admin`
 - 📁 `modules`
   - 📁 `portal`
-    - [x] Existe  :red_circle: Cambios OK 📄 `blocks.php`
-    - [ ] Existe :green_circle: Cambios OK 📄 `info.php`
-    - [ ] Existe [ ] Cambios OK 📄 `module_meta.php`
-    - [ ] Existe [ ] Cambios OK 📄 `settings.php`
-    - [ ] Tarea 1 (:hourglass: En Progreso)
-    - [x] Tarea 2 (:white_check_mark: Completado)
+    | Bloques              | En Progreso | Completado |
+    |-----------------------|-------------|------------|
+    | 📄 `blocks.php`      | [ ]         | [ ]        |
+    | 📄 `info.php`        | [ ]         | [ ]        |
+    | 📄 `module_meta.php` | [x]         | [x]        |
+    | 📄 `settings.php`    | [x]         | [x]        |
 
 ### 📁 `inc`
 - 📁 `languages`
