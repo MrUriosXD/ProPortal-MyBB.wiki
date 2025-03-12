@@ -36,8 +36,8 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
 
 ### 📁 `portal`
 - 📁 `blocks`
-  - [x] Existe [ ] Cambios OK 📄 `block_announcements.php`
-  - [x] Existe [ ] Cambios OK 📄 `block_birthdays.php`
+  - [x] Existe [x] Cambios OK 📄 `block_announcements.php`
+  - [x] Existe [x] Cambios OK 📄 `block_birthdays.php`
   - [ ] Existe [ ] Cambios OK 📄 `block_calendar.php`
   - [ ] Existe [ ] Cambios OK 📄 `block_forumlist.php`
   - [x] Existe [ ] Cambios OK 📄 `block_latestposts.php`
