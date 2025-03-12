@@ -7,7 +7,7 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
 
 | Tarea              | En Progreso | Completado |
 |--------------------|-------------|------------|
-| Escribir código    | [x]         | [ ]        |
+| Escribir código    | :red_circle:         | [ ]        |
 | Probar funcionalidad | [ ]       | [ ]        |
 | Subir a producción | [x]         | [x]        |
 
