@@ -16,7 +16,7 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
 ### 📁 `admin`
 - 📁 `modules`
   - 📁 `portal`
-    - [x] Existe  [x] Cambios OK 📄 `blocks.php`
+    - [x] Existe  :red_circle: Cambios OK 📄 `blocks.php`
     - [ ] Existe [ ] Cambios OK 📄 `info.php`
     - [ ] Existe [ ] Cambios OK 📄 `module_meta.php`
     - [ ] Existe [ ] Cambios OK 📄 `settings.php`
