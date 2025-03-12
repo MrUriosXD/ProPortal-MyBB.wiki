@@ -1,70 +1,72 @@
-Welcome to the ProPortal-MyBB wiki!
+# Welcome to the ProPortal-MyBB wiki!
 # Estructura de Ficheros del Proyecto MyBB (Portal)
 
-Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB relacionado con el módulo del portal. Usa los checkboxes para verificar si cada elemento está presente en tu copia del proyecto.
+Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB relacionado con el módulo del portal. Usa los checkboxes para verificar:
+- **Existe**: Si el archivo o carpeta está presente en tu copia del proyecto.
+- **Cambios OK**: Si los cambios aplicados a ese elemento son correctos.
 
 ## Estructura de Directorios y Ficheros
 
 ### 📁 `admin`
 - 📁 `modules`
   - 📁 `portal`
-    - [ ] 📄 `blocks.php`
-    - [ ] 📄 `info.php`
-    - [ ] 📄 `module_meta.php`
-    - [ ] 📄 `settings.php`
+    - [ ] Existe [ ] Cambios OK 📄 `blocks.php`
+    - [ ] Existe [ ] Cambios OK 📄 `info.php`
+    - [ ] Existe [ ] Cambios OK 📄 `module_meta.php`
+    - [ ] Existe [ ] Cambios OK 📄 `settings.php`
 
 ### 📁 `inc`
 - 📁 `languages`
   - 📁 `english`
     - 📁 `admin`
-    - [ ] 📄 `portal_blocks.lang.php`
-    - [ ] 📄 `portal_info.lang.php`
-    - [ ] 📄 `portal_module_meta.lang.php`
-    - [ ] 📄 `portal_settings.lang.php`
-  - [ ] 📄 `proportal.lang.php`
-  - [ ] 📄 `proportal_install.lang.php`
+      - [ ] Existe [ ] Cambios OK 📄 `portal_blocks.lang.php`
+      - [ ] Existe [ ] Cambios OK 📄 `portal_info.lang.php`
+      - [ ] Existe [ ] Cambios OK 📄 `portal_module_meta.lang.php`
+      - [ ] Existe [ ] Cambios OK 📄 `portal_settings.lang.php`
+    - [ ] Existe [ ] Cambios OK 📄 `proportal.lang.php`
+    - [ ] Existe [ ] Cambios OK 📄 `proportal_install.lang.php`
   - 📁 `espanol`
     - 📁 `admin`
-    - [ ] 📄 `portal_blocks.lang.php`
-    - [ ] 📄 `portal_info.lang.php`
-    - [ ] 📄 `portal_module_meta.lang.php`
-    - [ ] 📄 `portal_settings.lang.php`
-  - [ ] 📄 `proportal.lang.php`
-  - [ ] 📄 `proportal_install.lang.php`
-
+      - [ ] Existe [ ] Cambios OK 📄 `portal_blocks.lang.php`
+      - [ ] Existe [ ] Cambios OK 📄 `portal_info.lang.php`
+      - [ ] Existe [ ] Cambios OK 📄 `portal_module_meta.lang.php`
+      - [ ] Existe [ ] Cambios OK 📄 `portal_settings.lang.php`
+    - [ ] Existe [ ] Cambios OK 📄 `proportal.lang.php`
+    - [ ] Existe [ ] Cambios OK 📄 `proportal_install.lang.php`
 
 ### 📁 `portal`
 - 📁 `blocks`
-  - [x] 📄 `block_announcements.php`
-  - [x] 📄 `block_birthdays.php`
-  - [ ] 📄 `block_calendar.php`
-  - [ ] 📄 `block_forumlist.php`
-  - [x] 📄 `block_latestposts.php`
-  - [ ] 📄 `block_latestthreads.php`
-  - [ ] 📄 `block_latestusers.php`
-  - [ ] 📄 `block_menu.php`
-  - [ ] 📄 `block_menudynamy.php`
-  - [ ] 📄 `block_minicalendar.php`
-  - [x] 📄 `block_search.php`
-  - [x] 📄 `block_stats.php`
-  - [ ] 📄 `block_threadannouncement.php`
-  - [ ] 📄 `block_topposters.php`
-  - [ ] 📄 `block_usercp.php`
-  - [ ] 📄 `block_whosonline.php`
+  - [x] Existe [ ] Cambios OK 📄 `block_announcements.php`
+  - [x] Existe [ ] Cambios OK 📄 `block_birthdays.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_calendar.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_forumlist.php`
+  - [x] Existe [ ] Cambios OK 📄 `block_latestposts.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_latestthreads.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_latestusers.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_menu.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_menudynamy.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_minicalendar.php`
+  - [x] Existe [ ] Cambios OK 📄 `block_search.php`
+  - [x] Existe [ ] Cambios OK 📄 `block_stats.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_threadannouncement.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_topposters.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_usercp.php`
+  - [ ] Existe [ ] Cambios OK 📄 `block_whosonline.php`
 - 📁 `inc`
-  - [ ] 📄 `proportal.class.php`
+  - [ ] Existe [ ] Cambios OK 📄 `proportal.class.php`
 - 📁 `install`
-  - [ ] 📄 `index.php`
-  - [ ] 📄 `stylesheet.css`
+  - [ ] Existe [ ] Cambios OK 📄 `index.php`
+  - [ ] Existe [ ] Cambios OK 📄 `stylesheet.css`
   - 📁 `resources`
-    - [ ] 📄 `mysql_db_inserts.php`
-    - [ ] 📄 `mysql_db_tables.php`
-    - [ ] 📄 `output.php`
-    - [ ] 📄 `proportal_templates.xml`
+    - [ ] Existe [ ] Cambios OK 📄 `mysql_db_inserts.php`
+    - [ ] Existe [ ] Cambios OK 📄 `mysql_db_tables.php`
+    - [ ] Existe [ ] Cambios OK 📄 `output.php`
+    - [ ] Existe [ ] Cambios OK 📄 `proportal_templates.xml`
 
 ## Instrucciones
-- Marca los checkboxes (`[x]`) junto a cada archivo o carpeta que confirmes que existe en tu proyecto.
-- Si sabes los nombres de los dos ficheros en la raíz de `portal` que no se especificaron, actualiza los placeholders `[Fichero 1 sin nombre especificado]` y `[Fichero 2 sin nombre especificado]` con sus nombres reales.
+- Marca `[x]` en **Existe** si confirmas que el archivo o carpeta está presente en tu proyecto.
+- Marca `[x]` en **Cambios OK** si verificas que los cambios realizados en ese archivo o carpeta son correctos.
+- Si sabes los nombres de los ficheros adicionales en la raíz de `portal` (si los hay), añádelos a esta lista.
 
 ## Notas
 - Esta estructura está basada en la información proporcionada el 12 de marzo de 2025.
