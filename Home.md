@@ -5,11 +5,11 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
 - **Existe**: Si el archivo o carpeta está presente en tu copia del proyecto.
 - **Cambios OK**: Si los cambios aplicados a ese elemento son correctos.
 
-| Tarea              | Estado 1: En Progreso | Estado 2: Completado |
-|--------------------|-----------------------|----------------------|
-| Escribir código    | [x] :hourglass:       | [ ] :white_check_mark: |
-| Probar funcionalidad | [ ] :hourglass:     | [ ] :white_check_mark: |
-| Subir a producción | [x] :hourglass:       | [x] :white_check_mark: |
+| Tarea              | En Progreso | Completado |
+|--------------------|-------------|------------|
+| Escribir código    | [x]         | [ ]        |
+| Probar funcionalidad | [ ]       | [ ]        |
+| Subir a producción | [x]         | [x]        |
 
 ## Estructura de Directorios y Ficheros
 
