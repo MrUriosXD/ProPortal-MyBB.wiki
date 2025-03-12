@@ -35,18 +35,18 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
 
 ### 📁 `portal`
 - 📁 `blocks`
-  - [ ] 📄 `block_announcements.php`
-  - [ ] 📄 `block_birthdays.php`
+  - [x] 📄 `block_announcements.php`
+  - [x] 📄 `block_birthdays.php`
   - [ ] 📄 `block_calendar.php`
   - [ ] 📄 `block_forumlist.php`
-  - [ ] 📄 `block_latestposts.php`
+  - [x] 📄 `block_latestposts.php`
   - [ ] 📄 `block_latestthreads.php`
   - [ ] 📄 `block_latestusers.php`
   - [ ] 📄 `block_menu.php`
   - [ ] 📄 `block_menudynamy.php`
   - [ ] 📄 `block_minicalendar.php`
-  - [ ] 📄 `block_search.php`
-  - [ ] 📄 `block_stats.php`
+  - [x] 📄 `block_search.php`
+  - [x] 📄 `block_stats.php`
   - [ ] 📄 `block_threadannouncement.php`
   - [ ] 📄 `block_topposters.php`
   - [ ] 📄 `block_usercp.php`
