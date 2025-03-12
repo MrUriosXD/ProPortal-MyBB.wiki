@@ -13,6 +13,26 @@ Este archivo contiene la estructura de directorios y ficheros del proyecto MyBB 
     - [ ] 📄 `module_meta.php`
     - [ ] 📄 `settings.php`
 
+### 📁 `inc`
+- 📁 `languages`
+  - 📁 `english`
+    - 📁 `admin`
+    - [ ] 📄 `portal_blocks.lang.php`
+    - [ ] 📄 `portal_info.lang.php`
+    - [ ] 📄 `portal_module_meta.lang.php`
+    - [ ] 📄 `portal_settings.lang.php`
+  - [ ] 📄 `proportal.lang.php`
+  - [ ] 📄 `proportal_install.lang.php`
+  - 📁 `espanol`
+    - 📁 `admin`
+    - [ ] 📄 `portal_blocks.lang.php`
+    - [ ] 📄 `portal_info.lang.php`
+    - [ ] 📄 `portal_module_meta.lang.php`
+    - [ ] 📄 `portal_settings.lang.php`
+  - [ ] 📄 `proportal.lang.php`
+  - [ ] 📄 `proportal_install.lang.php`
+
+
 ### 📁 `portal`
 - 📁 `blocks`
   - [ ] 📄 `block_announcements.php`
