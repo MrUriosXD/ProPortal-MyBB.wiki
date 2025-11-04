@@ -1,17 +1,19 @@
 # 🧱 ProPortal for MyBB
 
-**ProPortal** es un sistema de portal avanzado diseñado para integrarse perfectamente con **MyBB**.  
-Permite mostrar contenido dinámico del foro mediante bloques personalizables, ofreciendo una experiencia modular, moderna y adaptada.
+**ProPortal** es una extensión (complemento externo) diseñada para integrarse de forma transparente con **MyBB**, añadiendo un sistema de portal modular, dinámico y completamente administrable.
+
+A diferencia de un simple plugin, **ProPortal cuenta con su propio instalador** que configura las tablas, plantillas y hojas de estilo necesarias para funcionar correctamente junto al foro.
 
 ---
 
 ## 🚀 Características principales
 
-- Totalmente integrado con MyBB.
-- Bloques dinámicos configurables desde el panel de administración.
-- Soporte completo para MyBB 1.8.39 y PHP 8.2.
-- Código limpio, seguro y optimizado.
-- Plantillas y estilos personalizables.
+- Integración total con MyBB (usuarios, permisos, plantillas, etc.).
+- Sistema modular basado en bloques (PHP o personalizados).
+- Panel de administración propio dentro de MyBB.
+- Instalador independiente con importación automática de recursos.
+- Totalmente compatible con **MyBB 1.8.39** y **PHP 8.2**.
+- Código limpio, seguro y preparado para desarrollo futuro.
 
 ---
 
